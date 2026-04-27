@@ -1,0 +1,16 @@
+# Секреты
+.env
+.env.local
+.mcp.local.json
+
+# История запусков — не коммитим, это рабочие артефакты
+.claude/history/*/
+!.claude/history/.gitkeep
+
+# IDE
+.idea/
+*.iml
+.vscode/
+
+# Maven / сборка, если проект будет пересекаться с автотестами
+target/
